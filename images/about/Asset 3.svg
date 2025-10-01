@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1449.55 311.59">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #dd7192;
+        font-family: KunstlerScript, 'Kunstler Script';
+        font-size: 194.82px;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #482e43;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-3 {
+        fill: #958792;
+        font-family: Poppins-SemiBold, Poppins;
+        font-size: 12px;
+        font-weight: 600;
+      }
+    </style>
+  </defs>
+  <g id="Layer_2-2" data-name="Layer 2">
+    <g>
+      <g>
+        <rect class="cls-2" x="613.57" y=".5" width="184.24" height="310.59" rx="92.12" ry="92.12"/>
+        <text class="cls-1" transform="translate(553.17 213.17)"><tspan x="0" y="0">Aj</tspan></text>
+      </g>
+      <text class="cls-3" transform="translate(0 150.14)"><tspan x="0" y="0">THE FUSION OF DESIGN PRINCIPLES WITH</tspan><tspan x="7.1" y="14.4">UNPARALLELED VISUAL STORYTELLING.</tspan></text>
+      <text class="cls-3" transform="translate(1182.14 150.14)"><tspan x="0" y="0">I CRAFT WEBSITES WHICH WILL ELEVATE YOUR</tspan><tspan x="56.78" y="14.4">BRAND TO GLOBAL STAGE.</tspan></text>
+    </g>
+  </g>
+</svg>
